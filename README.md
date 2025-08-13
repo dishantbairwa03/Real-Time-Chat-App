@@ -27,7 +27,11 @@ A modern full-stack chat application offering real-time messaging. Built using t
 
 ---
 
-## ​ Get Started
+## 🚀 Live Demo
+
+🔗 [**View Portfolio**](https://fullstack-chat-app-an5g.onrender.com)
+
+---
 
 ### Prerequisites
 
